@@ -10,11 +10,11 @@ from player import Player
 
 def main():
     pygame.init()
-    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
-    updatable=pygame.sprite.Group()
-    drawable=pygame.sprite.Group()
-    asteroids = pygame.sprite.Group()
-    shots=pygame.sprite.Group() 
+    screen= pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+    updatable: pygame.sprite.Groupble=pygame.sprite.Group()
+    drawable: pygame.sprite.Grouple=pygame.sprite.Group()
+    asteroids: pygame.sprite.Groupids = pygame.sprite.Group()
+    shots: pygame.sprite.Group=pygame.sprite.Group() 
 
     Asteroid.containers=(asteroids,updatable,drawable)
     AsteroidField.containers =updatable 
@@ -43,11 +43,11 @@ def main():
                 print("Game over")
                 sys.exit()
 
-        for shot in shots:
-            if asteroid.collides_with(shot):
-                log_event("asteroid_shot")
-                shot.kill()
-                asteroid.kill()
+            for shot in shots:
+                if asteroid.collides_with(shot):
+                    log_event("asteroid_shot")
+                    shot.kill()
+                    asteroid.split()
 
 
         screen.fill("black")
